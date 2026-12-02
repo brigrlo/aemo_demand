@@ -4,7 +4,7 @@
    "region": "QLD1",
    "day": "2026-12-07",
    "day_label": "Mon 07 Dec",
-   "lead": 5,
+   "lead": 4,
    "chips": [
     {
      "kind": "band",
@@ -14,14 +14,14 @@
     {
      "kind": "streak",
      "dir": "up",
-     "text": "Revised ↑ 3 days, +466 MW"
+     "text": "Revised ↑ 4 days, +746 MW"
     }
    ]
   },
   {
    "region": "QLD1",
-   "day": "2026-12-09",
-   "day_label": "Wed 09 Dec",
+   "day": "2026-12-10",
+   "day_label": "Thu 10 Dec",
    "lead": 7,
    "chips": [
     {
@@ -33,9 +33,9 @@
   },
   {
    "region": "QLD1",
-   "day": "2026-12-06",
-   "day_label": "Sun 06 Dec",
-   "lead": 4,
+   "day": "2026-12-09",
+   "day_label": "Wed 09 Dec",
+   "lead": 6,
    "chips": [
     {
      "kind": "band",
@@ -48,7 +48,7 @@
    "region": "NSW1",
    "day": "2026-12-04",
    "day_label": "Fri 04 Dec",
-   "lead": 2,
+   "lead": 1,
    "chips": [
     {
      "kind": "band",
@@ -61,7 +61,7 @@
    "region": "NSW1",
    "day": "2026-12-03",
    "day_label": "Thu 03 Dec",
-   "lead": 1,
+   "lead": 0,
    "chips": [
     {
      "kind": "band",
@@ -74,7 +74,7 @@
    "region": "NSW1",
    "day": "2026-12-06",
    "day_label": "Sun 06 Dec",
-   "lead": 4,
+   "lead": 3,
    "chips": [
     {
      "kind": "band",
