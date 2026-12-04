@@ -4,7 +4,7 @@
    "region": "QLD1",
    "day": "2026-12-07",
    "day_label": "Mon 07 Dec",
-   "lead": 3,
+   "lead": 2,
    "chips": [
     {
      "kind": "band",
@@ -17,7 +17,7 @@
    "region": "QLD1",
    "day": "2026-12-10",
    "day_label": "Thu 10 Dec",
-   "lead": 6,
+   "lead": 5,
    "chips": [
     {
      "kind": "band",
@@ -30,20 +30,7 @@
    "region": "QLD1",
    "day": "2026-12-11",
    "day_label": "Fri 11 Dec",
-   "lead": 7,
-   "chips": [
-    {
-     "kind": "band",
-     "dir": "up",
-     "text": "Evening spread high"
-    }
-   ]
-  },
-  {
-   "region": "NSW1",
-   "day": "2026-12-04",
-   "day_label": "Fri 04 Dec",
-   "lead": 0,
+   "lead": 6,
    "chips": [
     {
      "kind": "band",
@@ -56,7 +43,7 @@
    "region": "NSW1",
    "day": "2026-12-06",
    "day_label": "Sun 06 Dec",
-   "lead": 2,
+   "lead": 1,
    "chips": [
     {
      "kind": "band",
@@ -66,5 +53,5 @@
    ]
   }
  ],
- "omitted": 2
+ "omitted": 3
 }
