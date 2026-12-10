@@ -4,7 +4,7 @@
    "region": "QLD1",
    "day": "2026-12-15",
    "day_label": "Tue 15 Dec",
-   "lead": 5,
+   "lead": 4,
    "chips": [
     {
      "kind": "band",
@@ -17,7 +17,7 @@
    "region": "QLD1",
    "day": "2026-12-14",
    "day_label": "Mon 14 Dec",
-   "lead": 4,
+   "lead": 3,
    "chips": [
     {
      "kind": "band",
@@ -28,8 +28,8 @@
   },
   {
    "region": "QLD1",
-   "day": "2026-12-10",
-   "day_label": "Thu 10 Dec",
+   "day": "2026-12-11",
+   "day_label": "Fri 11 Dec",
    "lead": 0,
    "chips": [
     {
@@ -43,7 +43,7 @@
    "region": "NSW1",
    "day": "2026-12-14",
    "day_label": "Mon 14 Dec",
-   "lead": 4,
+   "lead": 3,
    "chips": [
     {
      "kind": "band",
@@ -56,7 +56,7 @@
    "region": "NSW1",
    "day": "2026-12-13",
    "day_label": "Sun 13 Dec",
-   "lead": 3,
+   "lead": 2,
    "chips": [
     {
      "kind": "band",
@@ -69,7 +69,7 @@
    "region": "NSW1",
    "day": "2026-12-15",
    "day_label": "Tue 15 Dec",
-   "lead": 5,
+   "lead": 4,
    "chips": [
     {
      "kind": "band",
@@ -82,7 +82,7 @@
    "region": "VIC1",
    "day": "2026-12-12",
    "day_label": "Sat 12 Dec",
-   "lead": 2,
+   "lead": 1,
    "chips": [
     {
      "kind": "band",
@@ -95,15 +95,15 @@
    "region": "VIC1",
    "day": "2026-12-13",
    "day_label": "Sun 13 Dec",
-   "lead": 3,
+   "lead": 2,
    "chips": [
     {
-     "kind": "band",
-     "dir": "up",
-     "text": "Evening spread high"
+     "kind": "streak",
+     "dir": "down",
+     "text": "Revised ↓ 3 days, -737 MW"
     }
    ]
   }
  ],
- "omitted": 5
+ "omitted": 6
 }
