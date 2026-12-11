@@ -4,19 +4,6 @@
    "region": "QLD1",
    "day": "2026-12-15",
    "day_label": "Tue 15 Dec",
-   "lead": 4,
-   "chips": [
-    {
-     "kind": "band",
-     "dir": "up",
-     "text": "Evening spread high"
-    }
-   ]
-  },
-  {
-   "region": "QLD1",
-   "day": "2026-12-14",
-   "day_label": "Mon 14 Dec",
    "lead": 3,
    "chips": [
     {
@@ -28,8 +15,21 @@
   },
   {
    "region": "QLD1",
-   "day": "2026-12-11",
-   "day_label": "Fri 11 Dec",
+   "day": "2026-12-16",
+   "day_label": "Wed 16 Dec",
+   "lead": 4,
+   "chips": [
+    {
+     "kind": "band",
+     "dir": "up",
+     "text": "Evening spread high"
+    }
+   ]
+  },
+  {
+   "region": "QLD1",
+   "day": "2026-12-12",
+   "day_label": "Sat 12 Dec",
    "lead": 0,
    "chips": [
     {
@@ -43,7 +43,7 @@
    "region": "NSW1",
    "day": "2026-12-14",
    "day_label": "Mon 14 Dec",
-   "lead": 3,
+   "lead": 2,
    "chips": [
     {
      "kind": "band",
@@ -56,7 +56,7 @@
    "region": "NSW1",
    "day": "2026-12-13",
    "day_label": "Sun 13 Dec",
-   "lead": 2,
+   "lead": 1,
    "chips": [
     {
      "kind": "band",
@@ -69,12 +69,17 @@
    "region": "NSW1",
    "day": "2026-12-15",
    "day_label": "Tue 15 Dec",
-   "lead": 4,
+   "lead": 3,
    "chips": [
     {
      "kind": "band",
      "dir": "up",
      "text": "Evening spread high"
+    },
+    {
+     "kind": "streak",
+     "dir": "up",
+     "text": "Revised ↑ 3 days, +773 MW"
     }
    ]
   },
@@ -82,7 +87,7 @@
    "region": "VIC1",
    "day": "2026-12-12",
    "day_label": "Sat 12 Dec",
-   "lead": 1,
+   "lead": 0,
    "chips": [
     {
      "kind": "band",
@@ -95,15 +100,15 @@
    "region": "VIC1",
    "day": "2026-12-13",
    "day_label": "Sun 13 Dec",
-   "lead": 2,
+   "lead": 1,
    "chips": [
     {
      "kind": "streak",
      "dir": "down",
-     "text": "Revised ↓ 3 days, -737 MW"
+     "text": "Revised ↓ 4 days, -988 MW"
     }
    ]
   }
  ],
- "omitted": 6
+ "omitted": 3
 }
