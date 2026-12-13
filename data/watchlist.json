@@ -2,9 +2,9 @@
  "rows": [
   {
    "region": "QLD1",
-   "day": "2026-12-17",
-   "day_label": "Thu 17 Dec",
-   "lead": 4,
+   "day": "2026-12-16",
+   "day_label": "Wed 16 Dec",
+   "lead": 2,
    "chips": [
     {
      "kind": "band",
@@ -15,8 +15,8 @@
   },
   {
    "region": "QLD1",
-   "day": "2026-12-13",
-   "day_label": "Sun 13 Dec",
+   "day": "2026-12-14",
+   "day_label": "Mon 14 Dec",
    "lead": 0,
    "chips": [
     {
@@ -30,7 +30,7 @@
    "region": "QLD1",
    "day": "2026-12-18",
    "day_label": "Fri 18 Dec",
-   "lead": 5,
+   "lead": 4,
    "chips": [
     {
      "kind": "band",
@@ -43,6 +43,24 @@
    "region": "NSW1",
    "day": "2026-12-14",
    "day_label": "Mon 14 Dec",
+   "lead": 0,
+   "chips": [
+    {
+     "kind": "band",
+     "dir": "up",
+     "text": "Evening spread high"
+    },
+    {
+     "kind": "streak",
+     "dir": "down",
+     "text": "Revised ↓ 3 days, -1,041 MW"
+    }
+   ]
+  },
+  {
+   "region": "NSW1",
+   "day": "2026-12-15",
+   "day_label": "Tue 15 Dec",
    "lead": 1,
    "chips": [
     {
@@ -54,61 +72,30 @@
   },
   {
    "region": "NSW1",
-   "day": "2026-12-13",
-   "day_label": "Sun 13 Dec",
-   "lead": 0,
+   "day": "2026-12-17",
+   "day_label": "Thu 17 Dec",
+   "lead": 3,
    "chips": [
     {
      "kind": "band",
      "dir": "up",
      "text": "Evening spread high"
-    }
-   ]
-  },
-  {
-   "region": "NSW1",
-   "day": "2026-12-15",
-   "day_label": "Tue 15 Dec",
-   "lead": 2,
-   "chips": [
-    {
-     "kind": "band",
-     "dir": "up",
-     "text": "Evening spread high"
-    },
-    {
-     "kind": "streak",
-     "dir": "up",
-     "text": "Revised ↑ 4 days, +969 MW"
     }
    ]
   },
   {
    "region": "VIC1",
-   "day": "2026-12-13",
-   "day_label": "Sun 13 Dec",
-   "lead": 0,
-   "chips": [
-    {
-     "kind": "streak",
-     "dir": "down",
-     "text": "Revised ↓ 5 days, -1,334 MW"
-    }
-   ]
-  },
-  {
-   "region": "SA1",
-   "day": "2026-12-19",
-   "day_label": "Sat 19 Dec",
-   "lead": 6,
+   "day": "2026-12-21",
+   "day_label": "Mon 21 Dec",
+   "lead": 7,
    "chips": [
     {
      "kind": "band",
-     "dir": "down",
-     "text": "Uncertainty 10–16h ▼ 39%"
+     "dir": "up",
+     "text": "Evening spread high"
     }
    ]
   }
  ],
- "omitted": 1
+ "omitted": 0
 }
