@@ -4,7 +4,33 @@
    "region": "QLD1",
    "day": "2027-01-01",
    "day_label": "Fri 01 Jan",
-   "lead": 1,
+   "lead": 0,
+   "chips": [
+    {
+     "kind": "band",
+     "dir": "up",
+     "text": "Evening spread high"
+    }
+   ]
+  },
+  {
+   "region": "QLD1",
+   "day": "2027-01-04",
+   "day_label": "Mon 04 Jan",
+   "lead": 3,
+   "chips": [
+    {
+     "kind": "streak",
+     "dir": "down",
+     "text": "Revised ↓ 3 days, -441 MW"
+    }
+   ]
+  },
+  {
+   "region": "NSW1",
+   "day": "2027-01-06",
+   "day_label": "Wed 06 Jan",
+   "lead": 5,
    "chips": [
     {
      "kind": "band",
@@ -15,9 +41,9 @@
   },
   {
    "region": "NSW1",
-   "day": "2027-01-06",
-   "day_label": "Wed 06 Jan",
-   "lead": 6,
+   "day": "2027-01-08",
+   "day_label": "Fri 08 Jan",
+   "lead": 7,
    "chips": [
     {
      "kind": "band",
@@ -30,20 +56,7 @@
    "region": "NSW1",
    "day": "2027-01-07",
    "day_label": "Thu 07 Jan",
-   "lead": 7,
-   "chips": [
-    {
-     "kind": "band",
-     "dir": "up",
-     "text": "Evening spread high"
-    }
-   ]
-  },
-  {
-   "region": "NSW1",
-   "day": "2027-01-05",
-   "day_label": "Tue 05 Jan",
-   "lead": 5,
+   "lead": 6,
    "chips": [
     {
      "kind": "band",
@@ -56,7 +69,7 @@
    "region": "VIC1",
    "day": "2027-01-05",
    "day_label": "Tue 05 Jan",
-   "lead": 5,
+   "lead": 4,
    "chips": [
     {
      "kind": "band",
@@ -69,7 +82,7 @@
    "region": "VIC1",
    "day": "2027-01-06",
    "day_label": "Wed 06 Jan",
-   "lead": 6,
+   "lead": 5,
    "chips": [
     {
      "kind": "band",
@@ -82,7 +95,7 @@
    "region": "SA1",
    "day": "2027-01-01",
    "day_label": "Fri 01 Jan",
-   "lead": 1,
+   "lead": 0,
    "chips": [
     {
      "kind": "low",
@@ -92,5 +105,5 @@
    ]
   }
  ],
- "omitted": 0
+ "omitted": 1
 }
